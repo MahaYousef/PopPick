@@ -19,17 +19,17 @@ Tell Poppy what you feel like watching, in your own words, and she'll find the m
 </div>
 
 ---
+## About PopPick
+
+A movie finder with an AI panda. Describe what you feel like watching, and Poppy finds real movies that match.
+
 
 ## 🐼 Meet Poppy
 
 <img width="959" height="509" alt="Screenshot 2026-12-27 160638" src="https://github.com/user-attachments/assets/af447f71-12d8-4ee5-963c-945bc34ea109" />
 
 
-## The problem
 
-You sit down to watch a movie. Thirty minutes later, you're still scrolling and the popcorn is gone.
-
-Filters like "Comedy" and "2010s" don't help much when what you really mean is *"something light, I had a bad day"*. So I built an app that understands the second one.
 
 ##  What it does
 
