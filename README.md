@@ -38,11 +38,13 @@ A movie finder with an AI panda. Describe what you feel like watching, and Poppy
 ##  What it does
 
 | | |
+|---|---|
 |  **Understands your words** | Describe a mood, a story or a situation, not a filter |
 |  **Remembers the chat** | Say "older ones" or "something shorter" and Poppy follows |
 |  **Checks the AI** | Every suggestion is looked up on TMDB, and titles that aren't found are skipped |
 |  **Lets you browse** | 8 genres in scrolling rows, each with its own full page |
 |  **Survives bad internet** | Failed requests are tried again, up to 5 times |
+|  **Keeps keys secret** | API keys stay on the server and never reach the browser |
 
 ##  How it works
 
