@@ -31,7 +31,8 @@ A movie finder with an AI panda. Describe what you feel like watching, and Poppy
 
 ## 🐼 Meet Poppy
 
-![Uploading Screenshot 2026-12-27 160638.png…]()
+<img width="959" height="502" alt="Screenshot 2026-12-27 160638" src="https://github.com/user-attachments/assets/105af5c9-bafe-4f9a-b053-f84afc5b4d8b" />
+
 
 
 
