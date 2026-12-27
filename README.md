@@ -14,7 +14,8 @@ Tell Poppy what you feel like watching, in your own words, and she'll find the m
 
 **[Try PopPick](https://movie-night-picker-eta.vercel.app)**
 
-<img width="959" height="509" alt="Screenshot 2026-12-27 160321" src="https://github.com/user-attachments/assets/bc3752e0-5108-41d8-a66d-8ec0d6b10440" />
+<img width="959" height="498" alt="Screenshot 2026-12-27 160321" src="https://github.com/user-attachments/assets/1a099660-adc1-413a-a67e-b634045ba91d" />
+
 
 </div>
 
@@ -30,7 +31,8 @@ A movie finder with an AI panda. Describe what you feel like watching, and Poppy
 
 ## 🐼 Meet Poppy
 
-<img width="959" height="509" alt="Screenshot 2026-12-27 160638" src="https://github.com/user-attachments/assets/af447f71-12d8-4ee5-963c-945bc34ea109" />
+![Uploading Screenshot 2026-12-27 160638.png…]()
+
 
 
 
