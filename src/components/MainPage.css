@@ -1,0 +1,42 @@
+.genre-link {
+  color: #ffbf49;
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+   display: flex;
+  justify-content: space-between;
+  align-items: center;
+margin-top:30px;
+padding:10px;
+
+}
+
+
+.genre-link span {
+  color: #c9b48a;
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.genre-link:hover span {
+  color: #ffbf49;
+}
+
+.credits {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 40px 20px;
+  color: #c9b48a;
+  font-size: 14px;
+  margin-top:50px;
+}
+
+.credits p {
+  margin: 0;
+}
+
+.credits img {
+  width: 40px;
+}
