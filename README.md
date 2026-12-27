@@ -14,7 +14,7 @@ Tell Poppy what you feel like watching, in your own words, and she'll find the m
 
 **[Try PopPick](https://movie-night-picker-eta.vercel.app)**
 
-
+<img width="959" height="509" alt="Screenshot 2026-12-27 160321" src="https://github.com/user-attachments/assets/bc3752e0-5108-41d8-a66d-8ec0d6b10440" />
 
 </div>
 
@@ -22,9 +22,10 @@ Tell Poppy what you feel like watching, in your own words, and she'll find the m
 
 ## 🐼 Meet Poppy
 
+<img width="959" height="509" alt="Screenshot 2026-12-27 160638" src="https://github.com/user-attachments/assets/af447f71-12d8-4ee5-963c-945bc34ea109" />
 
 
-## 😩 The problem
+## The problem
 
 You sit down to watch a movie. Thirty minutes later, you're still scrolling and the popcorn is gone.
 
@@ -56,61 +57,8 @@ flowchart LR
 
 An AI can invent a movie that doesn't exist. That's why Poppy never shows a title straight from the AI: each one has to be found on TMDB first.
 
-## 🧩 The hard parts
 
-**Making an AI's answer usable.** The app needs a friendly sentence *and* a list of titles from one block of text. Gemini is asked to mark each title with `MOVIE:`, so the code can tell Poppy's words from her suggestions.
-
-**Giving her a memory.** The AI doesn't remember anything between messages. The app sends the last 12 messages each time, with only the movie names, to keep it small.
-
-**One failed request used to crash everything.** The home page asks for 8 genres at once, so a single dropped connection stopped the app. Now each request tries again, and if it still fails, only that row is empty.
-
-## 🚀 Run it yourself
-
-You need [Node.js](https://nodejs.org), a free [Vercel](https://vercel.com) account, a [TMDB](https://www.themoviedb.org/settings/api) API Read Access Token, and a [Gemini](https://aistudio.google.com/apikey) API key.
-
-```bash
-# 1. Get the project
-git clone ADD_YOUR_GITHUB_LINK_HERE
-cd movie-night-picker
-npm install
-npm install -g vercel
-
-# 2. Connect it to Vercel and save your keys
-vercel link
-vercel env add TMDB_TOKEN development
-vercel env add GEMINI_API_KEY development
-
-# 3. Start it
-vercel dev
-```
-
-Open http://localhost:3000 and say hi to Poppy. 🐼
-
-> Use `vercel dev`, not `npm run dev`, because `npm run dev` doesn't run the `api` folder.
-
-<details>
-<summary><b>📁 Project structure</b></summary>
-
-```
-api/
-  movies.js    movies for one genre
-  search.js    finds a movie by its title
-  chat.js      asks Gemini for Poppy's answer
-public/        animations and logo
-src/
-  components/  the pages, navbar and movie cards
-  App.jsx      chooses which page to show
-```
-
-</details>
-
-## 💡 What's next
-
-- [ ] Trailers and movie details
-- [ ] A watchlist
-- [ ] "Load more" on the genre pages
-
-## 🙏 Credits
+## Credits
 
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
@@ -118,8 +66,7 @@ This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ---
 
-Made with 🍿 by **ADD_YOUR_NAME_HERE**
+Made with 🍿 by **Maha Yousef**
 
-*This was my first React app. If Poppy found you a good movie, give it a ⭐*
 
 </div>
